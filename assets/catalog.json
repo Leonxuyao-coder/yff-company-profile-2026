@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "YFF GROUP — Company Profile V1.2",
+    "subtitle": "Online Edition",
+    "version": "V1.2",
+    "total_pages": 20,
+    "brand": "YFF GROUP",
+    "issued": "2026.07"
+  },
+  "chapters": [
+    {
+      "id": "cover",
+      "label": "Cover",
+      "pages": [0]
+    },
+    {
+      "id": "about",
+      "label": "About Us",
+      "subtitle": "Company Introduction",
+      "cover": 1,
+      "pages": []
+    },
+    {
+      "id": "story",
+      "label": "Company Story",
+      "subtitle": "Since 1983",
+      "cover": 2,
+      "pages": [3, 4]
+    },
+    {
+      "id": "manufacturing",
+      "label": "Manufacturing",
+      "subtitle": "Global Production",
+      "cover": 5,
+      "pages": [6, 7, 8, 9]
+    },
+    {
+      "id": "products",
+      "label": "Product Categories",
+      "subtitle": "Fine Perfume / Personal Care / Home Aroma",
+      "cover": 10,
+      "pages": [11, 12]
+    },
+    {
+      "id": "clients",
+      "label": "Clients & Partners",
+      "subtitle": "Trusted Worldwide",
+      "cover": 13,
+      "pages": [14, 15, 16, 17]
+    },
+    {
+      "id": "contact",
+      "label": "Global & Thanks",
+      "subtitle": "Worldwide Offices",
+      "cover": 18,
+      "pages": [19]
+    }
+  ]
+}
